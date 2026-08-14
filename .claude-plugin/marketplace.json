@@ -1,0 +1,31 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "do-178c-skill",
+  "owner": {
+    "name": "SungJaeYu",
+    "url": "https://github.com/SungJaeYu"
+  },
+  "metadata": {
+    "description": "DO-178C / ED-12C airborne software certification artifacts for Claude Code.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "do-178c",
+      "source": "./",
+      "description": "Produce, review, and reason about DO-178C / ED-12C airborne software certification artifacts, tied back to the Annex A objectives they discharge.",
+      "version": "1.0.0",
+      "author": {
+        "name": "SungJaeYu"
+      },
+      "category": "workflow",
+      "keywords": [
+        "do-178c",
+        "ed-12c",
+        "avionics",
+        "safety-critical",
+        "certification"
+      ]
+    }
+  ]
+}

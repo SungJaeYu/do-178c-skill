@@ -1,0 +1,21 @@
+{
+  "name": "do-178c",
+  "description": "Produce, review, and reason about DO-178C / ED-12C airborne software certification artifacts: planning documents (PSAC, SDP, SVP, SCMP, SQAP), requirements and traceability, test cases and results, and gap analysis against the Annex A objectives — scaled by Design Assurance Level.",
+  "version": "1.0.0",
+  "author": {
+    "name": "SungJaeYu",
+    "url": "https://github.com/SungJaeYu"
+  },
+  "homepage": "https://github.com/SungJaeYu/do-178c-skill",
+  "repository": "https://github.com/SungJaeYu/do-178c-skill",
+  "license": "MIT",
+  "keywords": [
+    "do-178c",
+    "ed-12c",
+    "avionics",
+    "safety-critical",
+    "certification",
+    "do-330",
+    "mc-dc"
+  ]
+}

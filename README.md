@@ -21,13 +21,26 @@ Cross-cutting rules enforced in every mode: unbroken bidirectional traceability,
 
 ## Install
 
-The skill lives in the `do-178c/` folder of this repo (`SKILL.md` at its root plus a `references/` directory). Clone the repo, then copy that folder into a skills directory:
+### As a Claude Code plugin (recommended)
+
+This repo is its own [plugin marketplace](https://code.claude.com/docs/en/plugin-marketplaces). In Claude Code:
 
 ```
-git clone <this-repo>
-cp -r do-178c-skill/do-178c ~/.claude/skills/        # personal (all projects)
+/plugin marketplace add SungJaeYu/do-178c-skill
+/plugin install do-178c@do-178c-skill
+```
+
+Updates come through `/plugin` from then on.
+
+### As a plain skill folder
+
+The skill itself is `skills/do-178c/` (`SKILL.md` plus a `references/` directory). Copy that folder into a skills directory:
+
+```
+git clone https://github.com/SungJaeYu/do-178c-skill.git
+cp -r do-178c-skill/skills/do-178c ~/.claude/skills/     # personal (all projects)
 # or, project-scoped:
-cp -r do-178c-skill/do-178c .claude/skills/          # commit to your repo
+cp -r do-178c-skill/skills/do-178c .claude/skills/       # commit to your repo
 ```
 
 Final layout must be `~/.claude/skills/do-178c/SKILL.md` — `SKILL.md` sits directly inside the `do-178c/` folder, not nested a level deeper. Start a new Claude Code session so it picks up the skill, then ask "what skills do you have?" to confirm.
@@ -37,7 +50,10 @@ Final layout must be `~/.claude/skills/do-178c/SKILL.md` — `SKILL.md` sits dir
 ## Structure
 
 ```
-do-178c/
+.claude-plugin/
+├── plugin.json                       # plugin manifest
+└── marketplace.json                  # makes this repo an installable marketplace
+skills/do-178c/
 ├── SKILL.md                          # mode routing + cross-cutting rules
 └── references/
     ├── planning-documents.md         # Mode 1 — plans & standards (§11 skeletons)
