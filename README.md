@@ -19,6 +19,21 @@ Four modes, routed by intent:
 
 Cross-cutting rules enforced in every mode: unbroken bidirectional traceability, derived-requirement safety feedback, DAL-correct structural coverage (A=MC/DC, B=decision, C=statement), independence, robustness testing, and DO-330 tool qualification.
 
+## Example review
+
+Try this fictional requirement and test record after installation.
+
+> Review the trace from HLR-12 to TC-07. HLR-12 requires a stale-data flag when sample age exceeds 500 ms. TC-07 supplies a 600 ms sample and expects the flag to be set. No execution record is attached. What evidence is missing?
+
+An illustrative review separates test design from execution evidence.
+
+| Item | Finding | Next action |
+| --- | --- | --- |
+| HLR-12 → TC-07 | The test exercises one value above the threshold. | Add checks at 500 ms and just above it using the system’s time resolution. Clarify the expected state at the boundary if unspecified. |
+| TC-07 → result | The expected value is documented. Actual behavior is unknown. | Record the build, inputs, observed flag and verdict before claiming a pass. |
+
+A trace link alone cannot establish that a test passed. Confirm the applicable software level and review objectives with the project’s approved plans.
+
 ## Install
 
 ### As a Claude Code plugin (recommended)
